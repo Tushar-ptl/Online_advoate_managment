@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open URL in New Tab</title>
+</head>
+<body>
+
+<button onclick="openURL()">Join the meet</button>
+
+<script>
+function openURL() {
+  var clientName = "{{ client_name }}";  // Get the client name from Django template
+  var url = 'https://meet.jit.si/myadvocate1?client=' + encodeURIComponent(clientName);
+  window.open(url, '_self');
+}
+</script>
+
+</body>
+</html>
